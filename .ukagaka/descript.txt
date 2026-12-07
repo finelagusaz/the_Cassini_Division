@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,カッシーニの空隙
+uuid,0Sq6HT+C8SY/O1JXy3WMIQ==
+sakura.name,カシス
+kero.name,間隙
+has_terms,0
+craftman,Fine Lagusaz
+craftmanurl,https://blankrune.sakura.ne.jp/
+homeurl,https://blankrune.sakura.ne.jp/named/the_Cassini_Division/update/
+languages,Japanese
+tags,r15,sexual,original,female,non-human,communicate
