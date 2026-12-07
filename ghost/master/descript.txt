@@ -14,3 +14,6 @@ icon,the_Cassini_Division.ico
 craftman,Fine Lagusaz
 craftmanw,Fine Lagusaz
 craftmanurl,https://blankrune.sakura.ne.jp/
+
+metainfo,https://raw.githubusercontent.com/finelagusaz/the_Cassini_Division/master/.ukagaka/
+githubrepo,https://github.com/finelagusaz/the_Cassini_Division
